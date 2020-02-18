@@ -20,3 +20,6 @@ https://docs.google.com/document/d/16MSeje95BPa95BfpL0VUGo0aqyqslCQV46wXz-5XME4/
 - Shirasaki et al., 2019: https://ui.adsabs.harvard.edu/abs/2020MNRAS.491..235S/abstract
 - Osato et al., 2018: https://ui.adsabs.harvard.edu/abs/2018MNRAS.475..532O/abstract
 - Schneider et al., 2019: https://ui.adsabs.harvard.edu/abs/2019arXiv191011357S/abstract
+- Shaw et al., 2010: https://ui.adsabs.harvard.edu/abs/2010ApJ...725.1452S/abstract
+- Flender et al., 2017: https://ui.adsabs.harvard.edu/abs/2017ApJ...837..124F/abstract
+
