@@ -14,3 +14,9 @@ https://docs.google.com/document/d/16MSeje95BPa95BfpL0VUGo0aqyqslCQV46wXz-5XME4/
 - ACT masks: `/global/cscratch1/sd/damonge/GSKY/ACT_data/mask_<quantity>_<field>.fits`
 - Link to other kappa data (sims and stuff): `/global/cscratch1/sd/damonge/GSKY/ACT_data/kappa_root/`
 - Link to other y data (sims and stuff): `/global/cscratch1/sd/damonge/GSKY/ACT_data/tilec_root/`
+
+## Modelling papers
+- Ostriker et al., 2005: https://ui.adsabs.harvard.edu/abs/2005ApJ...634..964O/abstract
+- Shirasaki et al., 2019: https://ui.adsabs.harvard.edu/abs/2020MNRAS.491..235S/abstract
+- Osato et al., 2018: https://ui.adsabs.harvard.edu/abs/2018MNRAS.475..532O/abstract
+- Schneider et al., 2019: https://ui.adsabs.harvard.edu/abs/2019arXiv191011357S/abstract
