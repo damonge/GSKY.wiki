@@ -22,6 +22,7 @@ https://docs.google.com/document/d/16MSeje95BPa95BfpL0VUGo0aqyqslCQV46wXz-5XME4/
 - Schneider et al., 2019: https://ui.adsabs.harvard.edu/abs/2019arXiv191011357S/abstract
 - Shaw et al., 2010: https://ui.adsabs.harvard.edu/abs/2010ApJ...725.1452S/abstract
 - Flender et al., 2017: https://ui.adsabs.harvard.edu/abs/2017ApJ...837..124F/abstract
+- Battaglia et al., https://arxiv.org/abs/1705.05881
 
 ## Random facts to remember
 - XMM has overlap with deep56
