@@ -56,7 +56,11 @@ TBD
    * `gamma_maps`: a FITS file containing `6 * nbins + 1` HDUs, where `nbins` is the number of tomographic bins used. The first `nbins` groups of 6 HDUs contain, in order: the estimated value of `gamma1` and `gamma2` in the corresponding bin, the mask to be used (proportional to the sum of weights in each pixel), a binary mask (describing whether a measurement of gamma exists in that pixel at all), a counts map (how many galaxies went into each pixel), and a table HDU containing the N(z)s of this bin (estimated from the reweighted COSMOS data and from PDF stacking). The final HDU contains a table listing the values of the multiplicative bias and rms ellipticity for each tomographic bin. The first HDU in the file also contains a header key `RESPONS` with the response of the full sample.
 
 ## 7 ACTMapper
-TBD
+* **Inputs**:
+   * `masked_fraction` (produced by `ReduceCat`)
+   * `act_inputs`: this is actually supplied as a config option. It should be a list of items. Each item corresponds to a quantity we want to correlate, and should be a list of three strings: 1- the name of the quantity being mapped (`y` for tSZ, `kappa` for CMB lensing), 2- A path to a FITS file containing the map. 3- A path to a FITS file containing its corresponding mask.
+* **Outputs**
+   * `act_maps`: a FITS file containing `2 * nmaps` HDUs, where `nmaps` is the number of items in `act_inputs`. Each HDU will contain a map cut out to the footprint of `masked_fraction`. Each pair of HDUs will contain first the corresponding map and then its mask. The name of the quantity being mapped can be accessed as the header key `DESCR` in the first map of the pair.
 
 ## 8 MapDiagnoser
 TBD
