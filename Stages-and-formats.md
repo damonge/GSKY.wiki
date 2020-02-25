@@ -1,4 +1,4 @@
-# Pipeline stages and formats
+# Pipeline stages and file formats
 
 The pipeline is made up of the following stages:
 ## 1 ReduceCat
