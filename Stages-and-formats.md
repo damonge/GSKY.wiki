@@ -45,7 +45,15 @@ TBD
    * `ngal_maps`: a FITS file containing `2 * nbins` HDUs, where `nbins` is the number of tomographic bins used. The even HDUs (0, 2, etc.) contain the galaxy count maps for each bin. The odd HDUs (1, 3, etc.) contain the N(z)s of the preceding map. N(z)s are stored as a table, and are estimated from the reweighted COSMOS data and from PDF stacking.
 
 ## 6 ShearMapper
-TBD
+* **File**: `shear_mapper.py`
+* **Intent**: this stage uses the clean catalog, masked fraction map and photo-z information to create galaxy shape maps and their associated N(z) (i.e. the data necessary to compute power spectra involving galaxy clustering and store them into SACC).
+* **Inputs**:
+   * `clean_catalog` (produced by `ReduceCat`)
+   * `masked_fraction` (produced by `ReduceCat`)
+   * `cosmos_weights` (produced by `COSMOSWeight`)
+   * `pdf_matched` (produced by `PDFMatch`)
+* **Outputs**
+   * `gamma_maps`: a FITS file containing `6 * nbins + 1` HDUs, where `nbins` is the number of tomographic bins used. The first `nbins` groups of 6 HDUs contain, in order: the estimated value of `gamma1` and `gamma2` in the corresponding bin, the mask to be used (proportional to the sum of weights in each pixel), a binary mask (describing whether a measurement of gamma exists in that pixel at all), a counts map (how many galaxies went into each pixel), and a table HDU containing the N(z)s of this bin (estimated from the reweighted COSMOS data and from PDF stacking). The final HDU contains a table listing the values of the multiplicative bias and rms ellipticity for each tomographic bin. The first HDU in the file also contains a header key `RESPONS` with the response of the full sample.
 
 ## 7 ACTMapper
 TBD
