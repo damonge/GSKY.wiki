@@ -34,7 +34,15 @@ TBD
 TBD
 
 ## 5 GalMapper
-TBD
+* **File**: `gal_mapper.py`
+* **Intent**: this stage uses the clean catalog, masked fraction map and photo-z information to create galaxy number counts maps and their associated N(z) (i.e. the data necessary to compute power spectra involving galaxy clustering and store them into SACC).
+* **Inputs**:
+   * `clean_catalog` (produced by `ReduceCat`)
+   * `masked_fraction` (produced by `ReduceCat`)
+   * `cosmos_weights` (produced by `COSMOSWeight`)
+   * `pdf_matched` (produced by `PDFMatch`)
+* **Outputs**
+   * `ngal_maps`: a FITS file containing `2 * nbins` HDUs, where `nbins` is the number of tomographic bins used. The even HDUs (0, 2, etc.) contain the galaxy count maps for each bin. The odd HDUs (1, 3, etc.) contain the N(z)s of the preceding map. N(z)s are stored as a table, and are estimated from the reweighted COSMOS data and from PDF stacking.
 
 ## 6 ShearMapper
 TBD
