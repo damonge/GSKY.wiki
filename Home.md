@@ -3,6 +3,9 @@ Welcome to the GSKY wiki!
 ## To-do list:
 https://docs.google.com/document/d/16MSeje95BPa95BfpL0VUGo0aqyqslCQV46wXz-5XME4/edit
 
+## Useful URLs
+- [ACT wiki for y maps](https://phy-wiki.princeton.edu/polwiki/pmwiki.php?n=ACTpolLensingAnalysisTelecon.V1CompSepMaps)
+
 ## Directories on NERSC:
 - Root: `/global/cscratch1/sd/damonge/GSKY/`
 - HSC: `/global/cscratch1/sd/damonge/GSKY/HSC_data`
