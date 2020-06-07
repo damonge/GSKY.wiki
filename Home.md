@@ -6,6 +6,13 @@ https://docs.google.com/document/d/16MSeje95BPa95BfpL0VUGo0aqyqslCQV46wXz-5XME4/
 ## Useful URLs
 - [ACT wiki for y maps](https://phy-wiki.princeton.edu/polwiki/pmwiki.php?n=ACTpolLensingAnalysisTelecon.V1CompSepMaps)
 
+## Pipeline data
+All the outputs and inputs will be placed in `/global/cscratch1/sd/damonge/GSKY`. To make sure everyone has access to them, remember to run the following when (re)generating new files:
+```
+find /global/cscratch1/sd/damonge/GSKY/ -type d -exec chmod 777 {} \;
+find /global/cscratch1/sd/damonge/GSKY/ -type f -exec chmod 666 {} \;
+```
+
 ## Directories on NERSC:
 - Root: `/global/cscratch1/sd/damonge/GSKY/`
 - HSC: `/global/cscratch1/sd/damonge/GSKY/HSC_data`
