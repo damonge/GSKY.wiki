@@ -9,8 +9,8 @@ https://docs.google.com/document/d/16MSeje95BPa95BfpL0VUGo0aqyqslCQV46wXz-5XME4/
 ## Pipeline data
 All the outputs and inputs will be placed in `/global/cscratch1/sd/damonge/GSKY`. To make sure everyone has access to them, remember to run the following when (re)generating new files:
 ```
-find /global/cscratch1/sd/damonge/GSKY/ -type d -exec chmod 777 {} \;
-find /global/cscratch1/sd/damonge/GSKY/ -type f -exec chmod 666 {} \;
+find /global/cscratch1/sd/damonge/GSKY/ -type d -exec chmod -f 777 {} \;
+find /global/cscratch1/sd/damonge/GSKY/ -type f -exec chmod -f 666 {} \;
 ```
 
 ## Directories on NERSC:
