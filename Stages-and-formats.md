@@ -22,6 +22,8 @@ The pipeline is made up of the following stages:
    * `depth_map`: 10-sigma depth in each band.
    * `ePSF_map`: PSF ellipticity map.  
    * `ePSFres_map`: PSF residual ellipticity map.
+   * `TPSF_map`: PSF size map.  
+   * `TPSFres_map`: PSF residual size map.
 * **Notes**: a possible config parameter for this stage is a FITS file containing a map we'll want to cross-correlate with. If present, then the pixelization (i.e. WCS header) of all maps will be defined at this stage so that this cross-correlation can be carried out later on.
 
 ## 2 SystMapper
