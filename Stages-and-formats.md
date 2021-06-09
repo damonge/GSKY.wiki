@@ -56,7 +56,7 @@ TBD
    * `pdf_matched` (produced by `PDFMatch`)
 * **Outputs**
    * `gamma_maps`: a FITS file containing `6 * nbins + 1` HDUs, where `nbins` is the number of tomographic bins used. The first `nbins` groups of 6 HDUs contain, in order: the estimated value of `gamma1` and `gamma2` in the corresponding bin, the mask to be used (proportional to the sum of weights in each pixel), a binary mask (describing whether a measurement of gamma exists in that pixel at all), a counts map (how many galaxies went into each pixel), and a table HDU containing the N(z)s of this bin (estimated from the reweighted COSMOS data and from PDF stacking). The final HDU contains a table listing the values of the multiplicative bias `mhats`, rms ellipticity `e2rms`, weighted mean squared ellipticity `w2e2` and responsivity `resp` for each tomographic bin.
-   * 'w2e2_maps`
+   * `w2e2_maps`: a FITS file containing `2 * nbins` HDUs, where `nbins` is the number of tomographic bins used. The first `nbins` groups contain the estimated value of `w2e2_1`, and the second `nbins` groups contain `w2e2_2`.
 
 ## 7 ACTMapper
 * **Inputs**:
