@@ -69,6 +69,8 @@ TBD
 TBD
 
 ## 9 PowerSpecter
+* **File**: `power_specter.py`  
+* **Intent**: compute all auto- and cross power spectra of the provided maps as well as corresponding noise power spectra and NaMaster window functions 
 * **Inputs**:
    * `masked_fraction` (produced by `ReduceCat`)
    * `ngal_maps` (produced by `GalMapper`)
@@ -90,8 +92,8 @@ TBD
    * `syst_masking_file` (path to file specifying cuts on systematics parameters)
 * **Outputs**
    * `dummy` (path to root directory)
-   * `noi_bias` (sacc file containing noise power spectra, effective ell bins and NaMaster window functions)
-   * `noi_bias_cpld_mskcorr` (sacc file containing coupled noise power spectra needed for covariance matrix estimation, effective ell bins and NaMaster window functions)
-   * `dpj_bias` (sacc file containing deprojection biases, effective ell bins and NaMaster window functions)
-   * `power_spectra_wodpj` (sacc file containing non-deprojected power spectra, effective ell bins and NaMaster window functions)
-   * `power_spectra_wdpj` (sacc file containing deprojected power spectra, effective ell bins and NaMaster window functions)
+   * `noi_bias` (sacc file containing noise power spectra for all sacc tracers, effective ell bins and NaMaster window functions)
+   * `noi_bias_cpld_mskcorr` (sacc file containing coupled noise power spectra for all sacc tracers needed for covariance matrix estimation, effective ell bins and NaMaster window functions)
+   * `dpj_bias` (sacc file containing deprojection biases for all sacc tracers, effective ell bins and NaMaster window functions)
+   * `power_spectra_wodpj` (sacc file containing non-deprojected power spectra for all sacc tracers, effective ell bins and NaMaster window functions)
+   * `power_spectra_wdpj` (sacc file containing deprojected power spectra for all sacc tracers, effective ell bins and NaMaster window functions)
