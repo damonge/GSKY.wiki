@@ -9,7 +9,7 @@ The pipeline is made up of the following stages:
    * `ishape_hsm_regauss_e1/e2_calib`: calibrated ellipticities for this galaxy.  
   The header of the clean catalog will also contain the following **keywords**:  
    * `MHAT_<1-4>`: multiplicative bias for each of the redshift bins.  
-   * `RESPONSE`: lensing response for the full catalog.  
+   * `RESPONSE_<1-4>`: lensing response for each of the redshift bins.  
   The stage will also generate **maps** of quantities mapped by the catalog objects: dust map, masks, depth map, star map, PSF ellipticity residual maps.  
 * **Inputs**:  
    * `raw_data` (fits file containing the raw HSC data)  
