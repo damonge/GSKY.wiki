@@ -98,7 +98,33 @@ TBD
    * `power_spectra_wodpj` (sacc file containing non-deprojected power spectra for all sacc tracers, effective ell bins and NaMaster window functions)
    * `power_spectra_wdpj` (sacc file containing deprojected power spectra for all sacc tracers, effective ell bins and NaMaster window functions)
 
-## 9 CovGauss
+## 10 CwspCalc
+* **File**: `cwsp_calculator.py`  
+* **Intent**: compute the the NaMaster workspaces for the Gaussian covariance matrix of all auto- and cross power spectra of the provided maps in parallel  
+* **Inputs**:
+   * `masked_fraction` (produced by `ReduceCat`)
+   * `ngal_maps` (produced by `GalMapper`)
+   * `shear_maps` (produced by `ShearMapper`)
+   * `act_maps` (produced by `ACTMapper`)
+   * `y_beam` (path to beam of ACT y-map)
+   * `dust_map` (produced by `ReduceCat`)
+   * `star_map` (produced by `ReduceCat`)
+   * `depth_map` (produced by `ReduceCat`)
+   * `ccdtemp_maps` (produced by `SystMapper`)
+   * `airmass_maps` (produced by `SystMapper`)
+   * `exptime_maps` (produced by `SystMapper`)
+   * `skylevel_maps` (produced by `SystMapper`)
+   * `sigma_sky_maps` (produced by `SystMapper`)
+   * `seeing_maps` (produced by `SystMapper`)
+   * `ellipt_maps` (produced by `SystMapper`)
+   * `nvisit_maps` (produced by `SystMapper`)
+   * `cosmos_weights` (produced by `COSMOSWeight`)
+   * `syst_masking_file` (path to file specifying cuts on systematics parameters)
+* **Outputs**
+   * `dummy` (path to root directory)
+   * `cov_mcm_` NaMaster covariance workspace for specific tracer combination
+
+## 11 CovGauss
 * **File**: `cov_gauss.py`  
 * **Intent**: compute the Gaussian covariance matrix of all auto- and cross power spectra of the provided maps  
 * **Inputs**:
@@ -128,3 +154,11 @@ TBD
    * else:
       * adds `cov_wodpj` to `power_spectra_wodpj`
       * adds `cov_wdpj` to `power_spectra_wdpj`
+
+## 12 EmceeRunner
+* **File**: `emcee_runner.py`  
+* **Intent**: fit for cosmological and astrophysics parameters in an MCMC
+* **Inputs**:
+   * `path2config` (path to configuration file)
+* **Outputs**
+   * MCM chains
