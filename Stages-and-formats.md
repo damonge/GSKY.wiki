@@ -122,9 +122,9 @@ TBD
    * `syst_masking_file` (path to file specifying cuts on systematics parameters)
 * **Outputs**
    * `dummy` (path to root directory)
-   * If the power spectra do not exist yet:
-      * `noi_bias` (sacc file containing noise power spectra for all sacc tracers, effective ell bins and NaMaster window functions)
-      * `noi_bias_cpld_mskcorr` (sacc file containing coupled noise power spectra for all sacc tracers needed for covariance matrix estimation, effective ell bins and NaMaster window functions)
-      * `dpj_bias` (sacc file containing deprojection biases for all sacc tracers, effective ell bins and NaMaster window functions)
-      * `power_spectra_wodpj` (sacc file containing non-deprojected power spectra for all sacc tracers, effective ell bins and NaMaster window functions)
-      * `power_spectra_wdpj` (sacc file containing deprojected power spectra for all sacc tracers, effective ell bins and NaMaster window functions)
+   * If power spectrum files don't exist:
+      * `cov_wodpj` (sacc file containing non-deprojected covariance matrix)
+      * `cov_wdpj` (sacc file containing deprojected covariance matrix)
+   * else:
+      * adds `cov_wodpj` to `power_spectra_wodpj`
+      * adds `cov_wdpj` to `power_spectra_wdpj`
