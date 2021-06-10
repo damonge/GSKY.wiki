@@ -124,7 +124,22 @@ TBD
    * `dummy` (path to root directory)
    * `cov_mcm_` NaMaster covariance workspace for specific tracer combination
 
-## 11 CovGauss
+## 11 GuessSpecter
+* **File**: `guess_specter.py`  
+* **Intent**: compute input theoretical power spectra used for covariance matrix estimation 
+* **Inputs**:
+   * `masked_fraction` (produced by `ReduceCat`)
+   * `ngal_maps` (produced by `GalMapper`)
+   * `shear_maps` (produced by `ShearMapper`)
+   * `act_maps` (produced by `ACTMapper`)
+   * `saccfile_signal` (produced by `PowerSpecter`)
+   * `saccfile_noise` (produced by `PowerSpecter`, needed to get tracers for theory prediction)
+* **Outputs**
+   * `dummy` (path to root directory)
+   * `guess_spectra_cpld\dcpld` (sacc file containing noisy coupled/decoupled guess power spectra)
+   * `noise-free_guess_spectra_cpld\dcpld` (sacc file containing noise-free coupled/decoupled guess power spectra)
+
+## 12 CovGauss
 * **File**: `cov_gauss.py`  
 * **Intent**: compute the Gaussian covariance matrix of all auto- and cross power spectra of the provided maps  
 * **Inputs**:
