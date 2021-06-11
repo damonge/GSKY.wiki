@@ -15,7 +15,7 @@
 
  `--ePSFres_map=/global/cscratch1/sd/damonge/GSKY/outputs/${fh}_ceci//ePSFres_map.fits   --config=./gsky_params/yaml_files/${fl}_config.yml`
 
-    `#python -m gsky SystMapper   --frames_data=/global/cscratch1/sd/damonge/GSKY/HSC_data/S16A_WIDE_frames.fits   --masked_fraction=/global/cscratch1/sd/damonge/GSKY/outputs/${fh}_ceci//masked_fraction.fits   `
+    `python -m gsky SystMapper   --frames_data=/global/cscratch1/sd/damonge/GSKY/HSC_data/S16A_WIDE_frames.fits   --masked_fraction=/global/cscratch1/sd/damonge/GSKY/outputs/${fh}_ceci//masked_fraction.fits   `
 
 `--ccdtemp_maps=/global/cscratch1/sd/damonge/GSKY/outputs/${fh}_ceci//ccdtemp_maps.fits   --airmass_maps=/global/cscratch1/sd/damonge/GSKY/outputs/${fh}_ceci//airmass_maps.fits   `
 
@@ -27,11 +27,11 @@
 
 `--config=./gsky_params/yaml_files/${fl}_config.yml`
 
-    `#python -m gsky PDFMatch   --clean_catalog=/global/cscratch1/sd/damonge/GSKY/outputs/${fh}_ceci//clean_catalog.fits   --pdf_dir=/global/cscratch1/sd/damonge/GSKY/HSC_data/pzs/${fh}/   `
+    `python -m gsky PDFMatch   --clean_catalog=/global/cscratch1/sd/damonge/GSKY/outputs/${fh}_ceci//clean_catalog.fits   --pdf_dir=/global/cscratch1/sd/damonge/GSKY/HSC_data/pzs/${fh}/   `
 
 `--pdf_matched=/global/cscratch1/sd/damonge/GSKY/outputs/${fh}_ceci//pdf_matched.txt   --config=./gsky_params/yaml_files/${fl}_config.yml``
 
-    ``#python -m gsky COSMOSWeight   --cosmos_data=/global/cscratch1/sd/damonge/GSKY/HSC_data/COSMOS2015_Laigle+_v1.1.fits   --cosmos_hsc=/global/cscratch1/sd/damonge/GSKY/HSC_data/HSC_DEEP_COSMOS.fits   `
+    ``python -m gsky COSMOSWeight   --cosmos_data=/global/cscratch1/sd/damonge/GSKY/HSC_data/COSMOS2015_Laigle+_v1.1.fits   --cosmos_hsc=/global/cscratch1/sd/damonge/GSKY/HSC_data/HSC_DEEP_COSMOS.fits   `
 
 `--cosmos_weights=/global/cscratch1/sd/damonge/GSKY/outputs/${fh}_ceci//cosmos_weights.fits   --config=./gsky_params/yaml_files/${fl}_config.yml`
 
