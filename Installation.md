@@ -34,9 +34,9 @@ ceci:
 
 `cd ceci`
 
-`python setup.py install (--user)`*
+`python setup.py install (--user)`^a
 
-* user install is probably not needed on della, but on cori it is for some reason.
+a user install is probably not needed on della, but on cori it is for some reason.
 
 sacc:
 
