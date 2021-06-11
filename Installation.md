@@ -1,27 +1,48 @@
 Installing GSKY on della:
 
-module load anaconda3
-conda create --name hscxact_baryons_venv
-source activate hscxact_baryons_venv
 
-conda install -c conda-forge setuptools_scm
-conda install -c anaconda astropy
+`module load anaconda3`
+
+`conda create --name hscxact_baryons_venv`
+
+`source activate hscxact_baryons_venv`
+
+`conda install -c conda-forge setuptools_scm`
+
+`conda install -c anaconda astropy`
+
 
 ceci:
-git clone https://github.com/LSSTDESC/ceci
-cd ceci
-python setup.py install --user
-sacc:
-git clone https://github.com/LSSTDESC/sacc
-cd sacc
-python setup.py install --user
-GSKY:
-git clone https://github.com/damonge/GSKY
 
-conda install -c conda-forge namaster
-conda install matplotlib
-conda install -c conda-forge shapely
-conda install -c conda-forge pyccl
-conda install -c conda-forge emcee
-conda install -c anaconda pandas
-conda install -c conda-forge scikit-learn
+`git clone https://github.com/LSSTDESC/ceci`
+
+`cd ceci`
+
+`python setup.py install --user`
+
+sacc:
+
+`git clone https://github.com/LSSTDESC/sacc`
+
+`cd sacc`
+
+`python setup.py install --user`
+
+GSKY:
+
+`git clone https://github.com/damonge/GSKY`
+
+
+`conda install -c conda-forge namaster`
+
+`conda install matplotlib`
+
+`conda install -c conda-forge shapely`
+
+`conda install -c conda-forge pyccl`
+
+`conda install -c conda-forge emcee`
+
+`conda install -c anaconda pandas`
+
+`conda install -c conda-forge scikit-learn`
