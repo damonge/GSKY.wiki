@@ -1,5 +1,6 @@
-Installing GSKY on della:
+## # Installing GSKY on della:
 
+Create and activate virtual environment:
 
 `module load anaconda3`
 
@@ -27,8 +28,7 @@ Install dependencies:
 
 `conda install -c conda-forge scikit-learn`
 
-
-ceci:
+Get and install ceci:
 
 `git clone https://github.com/LSSTDESC/ceci`
 
@@ -38,7 +38,7 @@ ceci:
 
 a user install is probably not needed on della, but on cori it is for some reason.
 
-sacc:
+Get and install sacc:
 
 `git clone https://github.com/LSSTDESC/sacc`
 
@@ -46,6 +46,6 @@ sacc:
 
 `python setup.py install (--user)`
 
-GSKY:
+Get GSKY:
 
 `git clone https://github.com/damonge/GSKY`
