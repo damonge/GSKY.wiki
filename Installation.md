@@ -7,31 +7,11 @@ Installing GSKY on della:
 
 `source activate hscxact_baryons_venv`
 
-`conda install -c conda-forge setuptools_scm`
+Install dependencies:
+
+(`conda install -c conda-forge setuptools_scm`)
 
 `conda install -c anaconda astropy`
-
-
-ceci:
-
-`git clone https://github.com/LSSTDESC/ceci`
-
-`cd ceci`
-
-`python setup.py install --user`
-
-sacc:
-
-`git clone https://github.com/LSSTDESC/sacc`
-
-`cd sacc`
-
-`python setup.py install --user`
-
-GSKY:
-
-`git clone https://github.com/damonge/GSKY`
-
 
 `conda install -c conda-forge namaster`
 
@@ -46,3 +26,24 @@ GSKY:
 `conda install -c anaconda pandas`
 
 `conda install -c conda-forge scikit-learn`
+
+
+ceci:
+
+`git clone https://github.com/LSSTDESC/ceci`
+
+`cd ceci`
+
+`python setup.py install (--user)`
+
+sacc:
+
+`git clone https://github.com/LSSTDESC/sacc`
+
+`cd sacc`
+
+`python setup.py install (--user)`
+
+GSKY:
+
+`git clone https://github.com/damonge/GSKY`
