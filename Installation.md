@@ -4,9 +4,9 @@ Create and activate virtual environment:
 
 `module load anaconda3`
 
-`conda create --name hscxact_baryons_venv`
+`conda create --name name_of_venv`
 
-`source activate hscxact_baryons_venv`
+`source activate name_of_venv`
 
 Install dependencies:
 
