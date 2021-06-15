@@ -51,15 +51,15 @@ Get GSKY:
 `git clone https://github.com/damonge/GSKY`
 
 
-## Install GSKY on cori:
+## Installing GSKY on cori:
 
 Create and activate virtual environment:
 
 `module load python`
 
-`conda create --name hscxact_baryons_venv`
+`conda create --name name_of_venv`
 
-`source activate hscxact_baryons_venv`
+`source activate name_of_venv`
 
 Install dependencies:
 
