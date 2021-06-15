@@ -1,4 +1,4 @@
-## # Installing GSKY on della:
+## Installing GSKY on della:
 
 Create and activate virtual environment:
 
@@ -25,6 +25,57 @@ Install dependencies:
 `conda install -c conda-forge emcee`
 
 `conda install -c anaconda pandas`
+
+`conda install -c conda-forge scikit-learn`
+
+Get and install ceci:
+
+`git clone https://github.com/LSSTDESC/ceci`
+
+`cd ceci`
+
+`python setup.py install (--user)`^a
+
+a user install is probably not needed on della, but on cori it is for some reason.
+
+Get and install sacc:
+
+`git clone https://github.com/LSSTDESC/sacc`
+
+`cd sacc`
+
+`python setup.py install (--user)`
+
+Get GSKY:
+
+`git clone https://github.com/damonge/GSKY`
+
+
+## Install GSKY on cori:
+
+Create and activate virtual environment:
+
+`module load python`
+
+`conda create --name hscxact_baryons_venv`
+
+`source activate hscxact_baryons_venv`
+
+Install dependencies:
+
+`conda install -c anaconda astropy`
+
+`conda install pandas`
+
+`conda install -c conda-forge namaster`
+
+`conda install matplotlib`
+
+`conda install -c conda-forge shapely`
+
+`conda install -c conda-forge pyccl`
+
+`conda install -c conda-forge emcee`
 
 `conda install -c conda-forge scikit-learn`
 
