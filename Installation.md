@@ -101,4 +101,8 @@ Get GSKY:
 
 `git clone https://github.com/damonge/GSKY`
 
-Install ipython kernel to 
+Install ipython kernel to run notebook with it:
+
+`conda install ipykernel`
+
+`python -m ipykernel install --user --name name_of_venv`
