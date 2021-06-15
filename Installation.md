@@ -100,3 +100,5 @@ Get and install sacc:
 Get GSKY:
 
 `git clone https://github.com/damonge/GSKY`
+
+Install ipython kernel to 
