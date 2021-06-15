@@ -53,6 +53,8 @@ Get GSKY:
 
 ## Installing GSKY on cori:
 
+**Note:** We will need to figure out `mpi4py` installation to get `emcee` working.
+
 Create and activate virtual environment:
 
 `module load python`
@@ -74,8 +76,6 @@ Install dependencies:
 `conda install -c conda-forge shapely`
 
 `conda install -c conda-forge pyccl`
-
-`conda install -c conda-forge emcee`
 
 `conda install -c conda-forge scikit-learn`
 
