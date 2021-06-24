@@ -34,9 +34,7 @@ Get and install ceci:
 
 `cd ceci`
 
-`python setup.py install (--user)`^a
-
-a user install is probably not needed on della, but on cori it is for some reason.
+`python setup.py install` 
 
 Get and install sacc:
 
@@ -44,7 +42,7 @@ Get and install sacc:
 
 `cd sacc`
 
-`python setup.py install (--user)`
+`python setup.py install`
 
 Get GSKY:
 
@@ -85,9 +83,7 @@ Get and install ceci:
 
 `cd ceci`
 
-`python setup.py install (--user)`^a
-
-a user install is probably not needed on della, but on cori it is for some reason.
+`python setup.py install`
 
 Get and install sacc:
 
@@ -95,7 +91,7 @@ Get and install sacc:
 
 `cd sacc`
 
-`python setup.py install (--user)`
+`python setup.py install`
 
 Get GSKY:
 
